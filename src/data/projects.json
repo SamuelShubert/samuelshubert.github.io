@@ -1,0 +1,34 @@
+﻿[
+  {
+    "id": "air-freight",
+    "title": "Air Freight Operations",
+    "subtitle": null,
+    "period": "2026 – now",
+    "context": "Programming 6 at KdG",
+    "summary": "A modular Spring Boot backend for air freight operations, built with DDD and hexagonal architecture.",
+    "badges": [],
+    "crown": false,
+    "description": "Backend for an air freight operations system, built as a modular monolith with Spring Modulith and domain-driven design. Each module follows hexagonal architecture, with PostgreSQL for persistence, RabbitMQ for messaging between modules and Keycloak for security.",
+    "role": "Pair project. I build the backend while my partner builds the React frontend.",
+    "result": null,
+    "tech": ["Java", "Spring Boot", "Spring Modulith", "PostgreSQL", "RabbitMQ", "Keycloak", "Docker Compose"],
+    "links": [],
+    "images": []
+  },
+  {
+    "id": "charcade",
+    "title": "Charcade",
+    "subtitle": null,
+    "period": "2026 – now",
+    "context": "Integration 5 at KdG",
+    "summary": "A board-game platform with a Python AI opponent, connected to the Spring platform through events.",
+    "badges": [],
+    "crown": false,
+    "description": "A gaming platform for two-player board games. The Spring Boot platform and its React frontend talk to a separate Python game service through events only, and the game comes with an AI opponent based on Monte Carlo tree search.",
+    "role": "Team project. I'm responsible for single sign-on with Keycloak across the platform and its games, and for PostgreSQL persistence.",
+    "result": null,
+    "tech": ["Java", "Spring Boot", "React", "Keycloak", "RabbitMQ", "PostgreSQL", "Python", "FastAPI"],
+    "links": [],
+    "images": []
+  }
+]

@@ -1,0 +1,56 @@
+﻿[
+  {
+    "id": "hack-the-future-2026",
+    "title": "Hack The Future",
+    "subtitle": null,
+    "period": "24 November 2026",
+    "context": "Antwerp",
+    "summary": "Scored 72% and ranked 9th of 22 in our category.",
+    "badges": [{ "label": "Built with AI", "kind": "ai" }],
+    "crown": false,
+    "description": null,
+    "role": null,
+    "result": "Scored 72%, ranked 9th of 22 in our category.",
+    "tech": [],
+    "links": [{ "label": "Event page", "url": "https://www.2026.hackthefuture.be/" }],
+    "images": []
+  },
+  {
+    "id": "tectonic-2026",
+    "title": "Tectonic Hackathon",
+    "subtitle": "Built TrustLens",
+    "period": "30 September 2026",
+    "context": "Antwerp",
+    "summary": "Built TrustLens, an answer engine that scores how much to trust each answer.",
+    "badges": [{ "label": "Built with AI", "kind": "ai" }],
+    "crown": false,
+    "description": "For the SD Worx challenge we built an engine that answers questions from company knowledge, gives each answer a confidence score and explains how it got there.",
+    "role": null,
+    "result": null,
+    "tech": ["Python", "FastAPI", "JavaScript", "LLMs"],
+    "links": [
+      { "label": "View code", "url": "https://github.com/SamuelShubert/tectonic_hackathon" },
+      { "label": "Event page", "url": "https://builderbase.com/event/tectonic-hackathon-antwerp-belgiums-biggest-hackathon" }
+    ],
+    "images": []
+  },
+  {
+    "id": "hack-nation-2026",
+    "title": "Hack-Nation Global AI Hackathon",
+    "subtitle": "Built RepairBid",
+    "period": "18–19 July 2026",
+    "context": "Brussels",
+    "summary": "Built RepairBid, an AI voice agent that phones repair shops and negotiates quotes.",
+    "badges": [{ "label": "Built with AI", "kind": "ai" }],
+    "crown": false,
+    "description": "An AI voice negotiator for car-repair quotes. You describe the repair once; it phones local shops, collects itemised quotes, then calls the best two back and negotiates using the cheapest competing offer.",
+    "role": null,
+    "result": null,
+    "tech": ["Next.js", "TypeScript", "PostgreSQL", "ElevenLabs", "Twilio", "OpenAI"],
+    "links": [
+      { "label": "View code", "url": "https://github.com/TroteaTeodor/Hacknation-Hackathon" },
+      { "label": "Event page", "url": "https://luma.com/8rfryv5k" }
+    ],
+    "images": []
+  }
+]

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+
+# Firebase config lives here locally; CI uses repo secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

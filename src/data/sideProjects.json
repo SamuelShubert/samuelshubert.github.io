@@ -1,0 +1,56 @@
+[
+  {
+    "id": "quick-multi-folder-compression",
+    "title": "Quick Multi-Folder Compression",
+    "subtitle": "Built for my job as a receptionist",
+    "period": "2024",
+    "context": "Made for work",
+    "summary": "A Windows tool that zips many folders in one go, each named with today's date.",
+    "badges": [{ "label": "Before AI coding", "kind": "pre-ai" }],
+    "crown": false,
+    "description": "I built this while working as a receptionist to speed up a task I used to do by hand. Drag in folders, optionally add JPEG images to copy into each one, and it zips every folder into itself with today's date in the file name. Folder lists can be saved and loaded as presets, and a date copier puts today's date on the clipboard in five formats.",
+    "role": null,
+    "result": null,
+    "tech": ["C#", "WinForms", ".NET 8"],
+    "links": [],
+    "images": [
+      { "src": "images/projects/quick-multi-folder-compression.webp", "alt": "Quick Multi-Folder Compression window with folder and image lists and a Compress button" }
+    ]
+  },
+  {
+    "id": "randomizations",
+    "title": "Randomizations",
+    "subtitle": null,
+    "period": "2023",
+    "context": "Personal project",
+    "summary": "A web tribute to my first App Store app: dice, numbers, letters or your own list.",
+    "badges": [],
+    "crown": false,
+    "description": "I made this in honour of Randomizations, my first app on the App Store back in 2018. Roll one to three dice, pick a number between any two values, pick a letter from the alphabet or a range, or make your own list and let it choose.",
+    "role": null,
+    "result": null,
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "links": [{ "label": "Visit site", "url": "https://samuelshubert.github.io/Randomizations/" }],
+    "images": [
+      { "src": "images/projects/randomizations.webp", "alt": "Randomizations home page with Dice, Numbers, Letters and Entries options and a die showing three" }
+    ]
+  },
+  {
+    "id": "keytaps",
+    "title": "Keyboard Taps",
+    "subtitle": null,
+    "period": "2023",
+    "context": "Learning project",
+    "summary": "Press a key and watch it move on a 3D keyboard.",
+    "badges": [{ "label": "Before AI coding", "kind": "pre-ai" }],
+    "crown": false,
+    "description": "Press keys on your keyboard and watch them animate on a 3D keyboard on screen. You can change the keyboard's perspective and colour.",
+    "role": null,
+    "result": null,
+    "tech": ["JavaScript", "CSS"],
+    "links": [{ "label": "Visit site", "url": "https://keytaps.netlify.app/" }],
+    "images": [
+      { "src": "images/projects/keyboard-taps.webp", "alt": "Keyboard Taps showing a dark 3D keyboard with two pressed keys lit in orange" }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "category": "Languages",
+    "items": ["Java", "Python", "C#", "JavaScript", "TypeScript", "SQL", { "name": "Swift", "deprecated": true }]
+  },
+  {
+    "category": "Backend",
+    "items": ["Spring Boot", "Spring Modulith", "Spring Security", "JPA & Hibernate", "FastAPI", "Hexagonal architecture & DDD"]
+  },
+  {
+    "category": "Frontend",
+    "items": ["HTML", "CSS", "React", "Vite", "Bootstrap", "Thymeleaf"]
+  },
+  {
+    "category": "Data & messaging",
+    "items": ["PostgreSQL", "SQLite", "RabbitMQ"]
+  },
+  {
+    "category": "Tooling",
+    "items": ["Git", "Linux terminal", "Docker & Docker Compose", "GitLab CI", "GitHub Actions", "Keycloak"]
+  },
+  {
+    "category": "IDEs",
+    "items": ["IntelliJ IDEA", "Visual Studio", "VS Code", "PyCharm", "WebStorm"]
+  },
+  {
+    "category": "Creative",
+    "items": ["Photography", "Adobe Photoshop", "Adobe Lightroom", "Adobe Premiere Pro", "DaVinci Resolve", "Sony cameras", "Nikon cameras"]
+  }
+]

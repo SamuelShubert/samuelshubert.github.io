@@ -1,0 +1,58 @@
+import { useState } from 'react';
+import { assetUrl } from '../assetUrl.js';
+import ExternalLink from './ExternalLink.jsx';
+import Modal from './Modal.jsx';
+
+export default function Footer() {
+  const [creditsOpen, setCreditsOpen] = useState(false);
+
+  return (
+    <footer className="site-footer">
+      <button
+        type="button"
+        className="footer-link"
+        onClick={() => setCreditsOpen(true)}
+        aria-haspopup="dialog"
+      >
+        Credits &amp; privacy
+      </button>
+
+      <Modal open={creditsOpen} onClose={() => setCreditsOpen(false)} labelledBy="credits-title">
+        <h3 id="credits-title">Credits &amp; privacy</h3>
+
+        <h4>Fonts</h4>
+        <p>
+          Bricolage Grotesque for headings and Source Serif 4 for text, both under the SIL Open Font
+          License and loaded from Google Fonts.
+        </p>
+
+        <h4>Icons</h4>
+        <p>
+          Interface icons from <ExternalLink href="https://lucide.dev">Lucide</ExternalLink> (ISC
+          license). The GitHub logo from <ExternalLink href="https://simpleicons.org">Simple Icons</ExternalLink>{' '}
+          (CC0). The LinkedIn logo is the official file from LinkedIn&apos;s brand page, and the CodePen
+          logo is CodePen&apos;s own cube mark. All logos remain trademarks of their owners and only link
+          to my profiles.
+        </p>
+
+        <h4>Background</h4>
+        <p>
+          Side Rays from <ExternalLink href="https://www.reactbits.dev">React Bits</ExternalLink>.
+        </p>
+
+        <h4>Privacy</h4>
+        <p>
+          This site sets no cookies and doesn&apos;t track you. It&apos;s hosted on GitHub Pages, which logs
+          visitors&apos; IP addresses for security, and the fonts are loaded from Google, which also
+          receives your IP address.
+        </p>
+
+        <div className="link-row">
+          <ExternalLink className="pill glass" href={assetUrl('third-party-licenses.txt')}>
+            Full license texts
+          </ExternalLink>
+        </div>
+      </Modal>
+    </footer>
+  );
+}

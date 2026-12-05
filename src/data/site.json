@@ -1,0 +1,14 @@
+{
+  "name": "Samuel Shubert",
+  "tagline": "Programmer | Photographer",
+  "role": "Applied computer science student at KdG",
+  "location": "Antwerp, BE",
+  "intro": "I mostly build backends with Java, Spring Boot and PostgreSQL, plus the odd tool in C# and Python.",
+  "photo": null,
+  "links": {
+    "github": "https://github.com/SamuelShubert",
+    "linkedin": "https://www.linkedin.com/in/samuel-shubert/",
+    "codepen": "https://codepen.io/samuelshubert/",
+    "cv": null
+  }
+}

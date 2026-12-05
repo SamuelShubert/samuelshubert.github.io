@@ -1,0 +1,42 @@
+[
+  {
+    "group": "Core",
+    "items": [
+      { "name": "React 19", "note": "Components for every section", "url": "https://react.dev" },
+      { "name": "Vite 7", "note": "Dev server and production build", "url": "https://vite.dev" },
+      { "name": "pnpm", "note": "Package manager", "url": "https://pnpm.io" },
+      { "name": "JSON files", "note": "All content lives in src/data, no backend or CMS", "url": null }
+    ]
+  },
+  {
+    "group": "Look & feel",
+    "items": [
+      { "name": "Plain CSS", "note": "No framework; glass tiles are backdrop-filter blur with translucent fills", "url": null },
+      { "name": "Side Rays", "note": "WebGL background from React Bits", "url": "https://www.reactbits.dev/backgrounds/side-rays" },
+      { "name": "Bricolage Grotesque", "note": "Headings", "url": "https://fonts.google.com/specimen/Bricolage+Grotesque" },
+      { "name": "Source Serif 4", "note": "Body text", "url": "https://fonts.google.com/specimen/Source+Serif+4" }
+    ]
+  },
+  {
+    "group": "Icons",
+    "items": [
+      { "name": "Lucide", "note": "Interface icons via lucide-react", "url": "https://lucide.dev" },
+      { "name": "Simple Icons", "note": "GitHub logo", "url": "https://simpleicons.org" }
+    ]
+  },
+  {
+    "group": "Browser features",
+    "items": [
+      { "name": "<dialog>", "note": "Tile detail pop-ups", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog" },
+      { "name": "<details>", "note": "These fold-away sections", "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details" },
+      { "name": "IntersectionObserver", "note": "Fade-in on scroll", "url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API" }
+    ]
+  },
+  {
+    "group": "Hosting",
+    "items": [
+      { "name": "GitHub Pages", "note": "Free static hosting", "url": "https://pages.github.com" },
+      { "name": "GitHub Actions", "note": "Builds and deploys on every push to main", "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages" }
+    ]
+  }
+]
