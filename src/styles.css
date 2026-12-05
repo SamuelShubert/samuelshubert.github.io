@@ -1045,6 +1045,75 @@ a.dev-stack-name:hover {
    Responsive
    ========================================================================== */
 
+/* Desktop: hero stays fixed on the left, everything else scrolls on the right. */
+@media (min-width: 1100px) {
+  :root {
+    --max: 84rem;
+    --header-space: 6rem;
+  }
+
+  main {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: start;
+    gap: clamp(3rem, 5vw, 5rem);
+  }
+
+  .hero {
+    position: sticky;
+    top: var(--header-space);
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 1.5rem;
+    max-height: calc(100dvh - var(--header-space));
+    /* Side padding (cancelled by the negative margin) keeps focus outlines from being clipped. */
+    margin-inline: -0.5rem;
+    padding: clamp(2.5rem, 6vw, 4.5rem) 0.5rem 2rem;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .hero::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.25rem, 5.5vw, 5rem);
+  }
+
+  /* More breathing room between the hero lines than on phones. */
+  .hero-tagline {
+    margin-top: 1.5rem;
+  }
+
+  .hero-role {
+    margin-top: 1.75rem;
+  }
+
+  .hero-location {
+    margin-top: 0.35rem;
+  }
+
+  .hero-intro {
+    margin-top: 1.5rem;
+    line-height: 1.75;
+  }
+
+  .hero-links {
+    margin-top: 2.75rem;
+  }
+
+  .hero-photo {
+    grid-row: 1;
+    width: clamp(8rem, 11vw, 10rem);
+    border-radius: 24px;
+  }
+
+  .hero-photo img {
+    border-radius: 18px;
+  }
+}
+
 /* Tablet and phone: the section links fold into a menu button. */
 @media (max-width: 900px) {
   .site-header-bar {

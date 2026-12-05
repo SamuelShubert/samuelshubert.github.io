@@ -38,14 +38,17 @@ export default function App() {
       <Header />
 
       <main id="main">
+        {/* On wide screens the hero stays put on the left while .content scrolls on the right. */}
         <Hero />
-        <TileSection id="experience" title="Experience" items={experience} />
-        <TileSection id="university-projects" title="University Projects" items={projects} />
-        <TileSection id="hobby-projects" title="Hobby Projects" items={sideProjects} />
-        <TileSection id="hackathons" title="Hackathons" items={hackathons} />
-        <Skills />
-        <NonTechWork />
-        <DevStack />
+        <div className="content">
+          <TileSection id="experience" title="Experience" items={experience} />
+          <TileSection id="university-projects" title="University Projects" items={projects} />
+          <TileSection id="hobby-projects" title="Hobby Projects" items={sideProjects} />
+          <TileSection id="hackathons" title="Hackathons" items={hackathons} />
+          <Skills />
+          <NonTechWork />
+          <DevStack />
+        </div>
       </main>
 
       <Footer />
