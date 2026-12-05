@@ -1,15 +1,15 @@
 [
   {
     "category": "Languages",
-    "items": ["Java", "Python", "C#", "JavaScript", "TypeScript", "SQL", { "name": "Swift", "deprecated": true }]
+    "items": ["Java", "Python", "C#", "JavaScript", "TypeScript", "SQL", "Bash", { "name": "Swift", "deprecated": true }]
   },
   {
     "category": "Backend",
-    "items": ["Spring Boot", "Spring Modulith", "Spring Security", "JPA & Hibernate", "FastAPI", "Hexagonal architecture & DDD"]
+    "items": ["Spring Boot", "Spring Modulith", "Spring Security", "OAuth2", "JPA & Hibernate", "FastAPI", "Hexagonal architecture & DDD"]
   },
   {
-    "category": "Frontend",
-    "items": ["HTML", "CSS", "React", "Vite", "Bootstrap", "Thymeleaf"]
+    "category": "Frontend & desktop",
+    "items": ["HTML", "CSS", "React", "Vite", "Bootstrap", "Thymeleaf", "Leaflet", "JavaFX"]
   },
   {
     "category": "Data & messaging",
@@ -17,7 +17,11 @@
   },
   {
     "category": "Tooling",
-    "items": ["Git", "Linux terminal", "Docker & Docker Compose", "GitLab CI", "GitHub Actions", "Keycloak"]
+    "items": ["Git", "Linux terminal", "Gradle", "Docker & Docker Compose", "Traefik", "GitLab CI", "GitHub Actions", "Keycloak"]
+  },
+  {
+    "category": "Hardware",
+    "items": ["Arduino"]
   },
   {
     "category": "IDEs",

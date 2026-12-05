@@ -1,7 +1,10 @@
 node_modules/
 dist/
 
-# Firebase config lives here locally; CI uses repo secrets
+# Personal to-do list, kept local
+TODO.md
+
+# Local environment files
 .env
 .env.local
 .env.*.local

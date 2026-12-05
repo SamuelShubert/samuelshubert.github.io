@@ -32,9 +32,7 @@ export default function DetailDialog({ item, onClose }) {
           )}
 
           {item.description && <p>{item.description}</p>}
-          {item.role && (
-            <p className="detail-role"><strong>My part:</strong> {item.role}</p>
-          )}
+          {item.role && <p className="detail-role">{item.role}</p>}
           {item.result && <p className="detail-result">{item.result}</p>}
 
           {item.tech.length > 0 && (

@@ -677,11 +677,6 @@ main {
   color: rgba(238, 238, 238, 0.75);
 }
 
-.detail-role strong {
-  color: var(--ink);
-  font-weight: 600;
-}
-
 .modal-panel > .detail-result {
   color: var(--signal);
   font-family: var(--font-display);
