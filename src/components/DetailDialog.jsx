@@ -20,6 +20,7 @@ export default function DetailDialog({ item, onClose }) {
             {item.crown && <Crown className="crown" size={26} strokeWidth={1.8} aria-hidden="true" />}
             {item.title}
           </h3>
+          {item.level && <p className="meta">{item.level}</p>}
           {item.subtitle && <p className="detail-subtitle">{item.subtitle}</p>}
           <Badges badges={item.badges} className="detail-badges" />
 

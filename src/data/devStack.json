@@ -14,7 +14,8 @@
       { "name": "Plain CSS", "note": "No framework; glass tiles are backdrop-filter blur with translucent fills", "url": null },
       { "name": "Side Rays", "note": "WebGL background from React Bits", "url": "https://www.reactbits.dev/backgrounds/side-rays" },
       { "name": "Bricolage Grotesque", "note": "Headings", "url": "https://fonts.google.com/specimen/Bricolage+Grotesque" },
-      { "name": "Source Serif 4", "note": "Body text", "url": "https://fonts.google.com/specimen/Source+Serif+4" }
+      { "name": "Source Serif 4", "note": "Body text", "url": "https://fonts.google.com/specimen/Source+Serif+4" },
+      { "name": "Silkscreen", "note": "Pixel font for my name", "url": "https://fonts.google.com/specimen/Silkscreen" }
     ]
   },
   {

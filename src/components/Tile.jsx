@@ -38,6 +38,7 @@ export default function Tile({ item, onOpen }) {
         {item.crown && <Crown className="crown" size={22} strokeWidth={1.8} aria-hidden="true" />}
         {item.title}
       </span>
+      {item.level && <span className="meta">{item.level}</span>}
       <span className="tile-summary">{item.summary}</span>
       <Badges badges={item.badges} />
 

@@ -22,8 +22,8 @@ export default function Footer() {
 
         <h4>Fonts</h4>
         <p>
-          Bricolage Grotesque for headings and Source Serif 4 for text, both under the SIL Open Font
-          License and loaded from Google Fonts.
+          Silkscreen for my name, Bricolage Grotesque for headings and Source Serif 4 for text, all
+          under the SIL Open Font License and loaded from Google Fonts.
         </p>
 
         <h4>Icons</h4>

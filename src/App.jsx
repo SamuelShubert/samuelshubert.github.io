@@ -6,6 +6,7 @@ import NonTechWork from './components/NonTechWork.jsx';
 import DevStack from './components/DevStack.jsx';
 import Footer from './components/Footer.jsx';
 import SideRays from './components/SideRays.jsx';
+import ScrollHint from './components/ScrollHint.jsx';
 import { useReveal } from './hooks/useReveal.js';
 import projects from './data/projects.json';
 import sideProjects from './data/sideProjects.json';
@@ -41,7 +42,7 @@ export default function App() {
         {/* On wide screens the hero stays put on the left while .content scrolls on the right. */}
         <Hero />
         <div className="content">
-          <TileSection id="experience" title="Experience" items={experience} />
+          <TileSection id="experience" title="Education and Experience" items={experience} />
           <TileSection id="university-projects" title="University Projects" items={projects} />
           <TileSection id="hobby-projects" title="Hobby Projects" items={sideProjects} />
           <TileSection id="hackathons" title="Hackathons" items={hackathons} />
@@ -50,6 +51,8 @@ export default function App() {
           <DevStack />
         </div>
       </main>
+
+      <ScrollHint target="experience" />
 
       <Footer />
     </>

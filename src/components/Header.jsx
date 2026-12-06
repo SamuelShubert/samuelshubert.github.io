@@ -3,7 +3,7 @@ import { Menu, X } from 'lucide-react';
 import site from '../data/site.json';
 
 const SECTIONS = [
-  { id: 'experience', label: 'Experience' },
+  { id: 'experience', label: 'Education & Experience' },
   { id: 'university-projects', label: 'University Projects' },
   { id: 'hobby-projects', label: 'Hobby Projects' },
   { id: 'hackathons', label: 'Hackathons' },
