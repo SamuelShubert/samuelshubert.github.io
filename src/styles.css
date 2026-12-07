@@ -321,7 +321,29 @@ main {
   font-size: 0.78rem;
   font-weight: 600;
   line-height: 1.4;
+}
+
+/* Only badges with a hover tooltip get the help cursor. */
+.badge[title] {
   cursor: help;
+}
+
+/* In the popup each badge sits on its own line with its explanation written out. */
+.badges-with-hints {
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.badge-with-hint {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.6rem;
+}
+
+.badge-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
 }
 
 /* ==========================================================================
@@ -832,6 +854,14 @@ main {
   color: var(--muted);
   text-decoration: line-through;
   text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent);
+}
+
+.skills-key {
+  margin: 1rem 0 0;
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  text-align: center;
 }
 
 /* ==========================================================================

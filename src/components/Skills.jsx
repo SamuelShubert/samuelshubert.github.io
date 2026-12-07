@@ -29,6 +29,9 @@ function highlight(text, query) {
   );
 }
 
+const DEPRECATED_NOTE = 'used it once, forgot most of it';
+const hasDeprecated = skills.some((group) => group.items.some((item) => item.deprecated));
+
 export default function Skills() {
   const [search, setSearch] = useState('');
   const groupRefs = useRef({});
@@ -109,12 +112,12 @@ export default function Skills() {
                 const dimmed = hasQuery && !itemHit && !group.categoryHit;
                 return (
                   <li key={name} data-dimmed={dimmed || undefined}>
-                    <span
-                      className={item.deprecated ? 'skill-name-deprecated' : undefined}
-                      title={item.deprecated ? 'Used it once, forgot most of it' : undefined}
-                    >
+                    <span className={item.deprecated ? 'skill-name-deprecated' : undefined}>
                       {itemHit ? highlight(name, query) : name}
                     </span>
+                    {item.deprecated && (
+                      <span className="visually-hidden"> ({DEPRECATED_NOTE})</span>
+                    )}
                   </li>
                 );
               })}
@@ -122,6 +125,13 @@ export default function Skills() {
           </div>
         ))}
       </div>
+
+      {/* Visible key for the crossed-out style. Screen readers get the note on each skill instead. */}
+      {hasDeprecated && (
+        <p className="skills-key" data-reveal aria-hidden="true">
+          <span className="skill-name-deprecated">Crossed out</span>: {DEPRECATED_NOTE}.
+        </p>
+      )}
     </section>
   );
 }
