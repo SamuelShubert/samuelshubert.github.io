@@ -4,7 +4,7 @@
   "role": "Applied computer science student",
   "school": "KdG University of Applied Sciences",
   "location": "Antwerp, BE",
-  "intro": "I build backends in Java with Spring Boot and PostgreSQL. Away from the keyboard, I'm usually behind a camera.",
+  "intro": "I build backends in Java with Spring Boot and PostgreSQL, and the React frontends that sit on top of them. Away from the keyboard, I'm usually behind a camera.",
   "photo": null,
   "links": {
     "github": "https://github.com/SamuelShubert",

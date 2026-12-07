@@ -54,7 +54,7 @@
     "period": "May 2018",
     "context": "First milestone",
     "level": "iPhone app",
-    "badges": [{ "label": "Before AI coding", "kind": "pre-ai" }],
+    "badges": [{ "label": "Hand-coded, pre-AI", "kind": "pre-ai" }],
     "crown": true,
     "description": "My first published app. I built Randomizations and released it on the App Store for iPhone on 24 May 2018.",
     "role": null,

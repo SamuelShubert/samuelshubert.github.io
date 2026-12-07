@@ -56,7 +56,7 @@
     "role": "Solo project.",
     "result": null,
     "tech": ["Traefik", "Docker Compose", "DuckDNS", "ZeroSSL", "PostgreSQL", "Spring Boot"],
-    "links": [{ "label": "Visit app", "url": "https://sam-infra3.duckdns.org/app/" }],
+    "links": [],
     "images": []
   },
   {
