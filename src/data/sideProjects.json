@@ -6,7 +6,7 @@
     "period": "2023",
     "context": "Personal project",
     "badges": [],
-    "crown": false,
+    "icon": null,
     "description": "I made this in honour of Randomizations, my first app on the App Store back in 2018. Roll one to three dice, pick a number between any two values, pick a letter from the alphabet or a range, or make your own list and let it choose.",
     "role": null,
     "result": null,
@@ -40,7 +40,7 @@
         "kind": "pre-ai"
       }
     ],
-    "crown": false,
+    "icon": null,
     "description": "Press keys on your keyboard and watch them animate on a 3D keyboard on screen. You can change the keyboard's perspective and colour.",
     "role": null,
     "result": null,
@@ -73,7 +73,7 @@
         "kind": "pre-ai"
       }
     ],
-    "crown": false,
+    "icon": null,
     "description": "I built this while working as a receptionist to speed up a task I used to do by hand. Drag in folders, optionally add JPEG images to copy into each one, and it zips every folder into itself with today's date in the file name. Folder lists can be saved and loaded as presets, and a date copier puts today's date on the clipboard in five formats.",
     "role": null,
     "result": null,

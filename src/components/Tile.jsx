@@ -1,6 +1,6 @@
-import { Crown } from 'lucide-react';
 import { assetUrl } from '../assetUrl.js';
 import Badges from './Badges.jsx';
+import TitleIcon from './TitleIcon.jsx';
 
 const MAX_TAGS = 3;
 
@@ -35,7 +35,7 @@ export default function Tile({ item, onOpen }) {
       </span>
 
       <span className="tile-title">
-        {item.crown && <Crown className="crown" size={22} strokeWidth={1.8} aria-hidden="true" />}
+        <TitleIcon name={item.icon} size={22} />
         {item.title}
       </span>
       {item.level && <span className="meta">{item.level}</span>}

@@ -1,8 +1,8 @@
-import { Crown } from 'lucide-react';
 import { assetUrl } from '../assetUrl.js';
 import Badges from './Badges.jsx';
 import ExternalLink from './ExternalLink.jsx';
 import Modal from './Modal.jsx';
+import TitleIcon from './TitleIcon.jsx';
 
 // Full details of a tile, shown in a modal.
 export default function DetailDialog({ item, onClose }) {
@@ -17,7 +17,7 @@ export default function DetailDialog({ item, onClose }) {
             {item.context && <span>{item.context}</span>}
           </p>
           <h3 id={titleId}>
-            {item.crown && <Crown className="crown" size={26} strokeWidth={1.8} aria-hidden="true" />}
+            <TitleIcon name={item.icon} size={26} />
             {item.title}
           </h3>
           {item.level && <p className="meta">{item.level}</p>}

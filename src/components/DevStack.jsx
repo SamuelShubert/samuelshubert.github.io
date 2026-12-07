@@ -7,8 +7,7 @@ export default function DevStack() {
   return (
     <Collapsible id="website-tech-stack" title="Website Tech Stack" subtle>
       <p className="dev-stack-intro">
-        <strong>For devs: like this website?</strong> Here&apos;s everything it&apos;s built with, so you
-        can make your own.
+        Like this website? Here&apos;s everything it&apos;s built with, so you can make your own.
       </p>
 
       <ul className="card-grid dev-stack-grid">
