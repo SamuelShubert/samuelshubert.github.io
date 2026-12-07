@@ -39,15 +39,19 @@ export default function Tile({ item, onOpen }) {
         {item.title}
       </span>
       {item.level && <span className="meta">{item.level}</span>}
-      <span className="tile-summary">{item.summary}</span>
-      <Badges badges={item.badges} />
 
-      {shownTags.length > 0 && (
-        <span className="tile-tags">
-          {shownTags.map((tech) => (
-            <span key={tech} className="tag">{tech}</span>
-          ))}
-          {hiddenTagCount > 0 && <span className="tag">+{hiddenTagCount}</span>}
+      {/* Bottom row: tags on the left, badges pushed to the bottom right. */}
+      {(shownTags.length > 0 || item.badges.length > 0) && (
+        <span className="tile-footer">
+          {shownTags.length > 0 && (
+            <span className="tile-tags">
+              {shownTags.map((tech) => (
+                <span key={tech} className="tag">{tech}</span>
+              ))}
+              {hiddenTagCount > 0 && <span className="tag">+{hiddenTagCount}</span>}
+            </span>
+          )}
+          <Badges badges={item.badges} className="tile-badges" />
         </span>
       )}
 

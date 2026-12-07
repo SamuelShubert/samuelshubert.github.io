@@ -11,6 +11,7 @@ My portfolio website.
 - Plain CSS for the glass look (no CSS framework)
 - Content stored as JSON files, no backend
 - [Side Rays](https://www.reactbits.dev/backgrounds/side-rays) background from React Bits (WebGL)
+- [react-type-animation](https://github.com/maxeth/react-type-animation) for the typed name
 - [Lucide](https://lucide.dev) icons and [Simple Icons](https://simpleicons.org) brand logos
 - [Bricolage Grotesque](https://fonts.google.com/specimen/Bricolage+Grotesque), [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) and [Silkscreen](https://fonts.google.com/specimen/Silkscreen) fonts
 - Hosted on [GitHub Pages](https://pages.github.com), deployed with [GitHub Actions](https://github.com/features/actions)

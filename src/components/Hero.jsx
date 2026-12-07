@@ -1,4 +1,5 @@
 import { siGithub } from 'simple-icons';
+import { TypeAnimation } from 'react-type-animation';
 import site from '../data/site.json';
 import { assetUrl } from '../assetUrl.js';
 import BrandIcon from './BrandIcon.jsx';
@@ -28,13 +29,34 @@ function LinkContent({ link }) {
   );
 }
 
-export default function Hero() {
+// The name types itself out once on page load, then calls onNameTyped so the rest can appear.
+// With reduced motion it is shown straight away.
+export default function Hero({ animateName, onNameTyped }) {
   return (
     <section id="top" className="hero" data-reveal>
       <div className="hero-text">
-        <h1>{site.name}</h1>
+        <h1 className="hero-name">
+          {animateName ? (
+            <>
+              <span className="visually-hidden">{site.name}</span>
+              {/* Invisible full name keeps the space, so nothing jumps while typing. */}
+              <span className="hero-name-ghost" aria-hidden="true">{site.name}</span>
+              <span className="hero-name-typed" aria-hidden="true">
+                <TypeAnimation
+                  wrapper="span"
+                  speed={40}
+                  cursor={false}
+                  sequence={[400, site.name, onNameTyped]}
+                />
+              </span>
+            </>
+          ) : (
+            site.name
+          )}
+        </h1>
         {site.tagline && <p className="hero-tagline">{site.tagline}</p>}
         <p className="hero-role">{site.role}</p>
+        {site.school && <p className="hero-school">{site.school}</p>}
         {site.location && <p className="hero-location">{site.location}</p>}
         <p className="hero-intro">{site.intro}</p>
 

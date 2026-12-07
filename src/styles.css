@@ -313,7 +313,7 @@ main {
   align-items: center;
   padding: 0.2rem 0.65rem;
   border: 1px solid;
-  border-radius: 999px;
+  border-radius: var(--radius-tag);
   font-family: var(--font-display);
   font-size: 0.78rem;
   font-weight: 600;
@@ -413,8 +413,15 @@ main {
 
 .hero-tagline,
 .hero-role,
+.hero-school,
 .hero-location {
   font-family: var(--font-display);
+}
+
+.hero-school {
+  margin: 0.2rem 0 0;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
 }
 
 .hero-tagline {
@@ -474,7 +481,7 @@ main {
 }
 
 .section-head h2 {
-  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
   font-weight: 750;
   letter-spacing: -0.02em;
 }
@@ -548,18 +555,44 @@ main {
   letter-spacing: -0.01em;
 }
 
-.tile-summary {
-  color: var(--ink-soft);
-  font-size: 1rem;
-  line-height: 1.55;
+.tile-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.5rem;
+  width: 100%;
+  margin-top: auto;
+  padding-top: 0.5rem;
 }
 
 .tile-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
-  margin-top: auto;
-  padding-top: 0.5rem;
+}
+
+.tile-badges {
+  margin-left: auto;
+}
+
+/* Scroll arrows and the expand toggle only exist for the desktop row (see the desktop block). */
+.tile-row-arrow,
+.section-toggle {
+  display: none;
+}
+
+.tile-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.section-toggle {
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
 }
 
 .tile-open {
@@ -715,8 +748,6 @@ main {
 }
 
 .skills-search {
-  max-width: 30rem;
-  margin: 0 auto 2.5rem;
   text-align: center;
 }
 
@@ -753,15 +784,17 @@ main {
   font-size: 0.95rem;
 }
 
+/* Two columns, filled top to bottom, so each card is only as tall as its list. */
 .skills-grid {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1rem;
+  --skills-gap: 1rem;
+  columns: 2;
+  column-gap: var(--skills-gap);
 }
 
 .skill-group {
-  flex: 0 1 16rem;
+  display: block;
+  margin-bottom: var(--skills-gap);
+  break-inside: avoid;
   padding: 2rem 2rem 1.75rem;
   text-align: left;
   scroll-margin: 7rem;
@@ -809,15 +842,6 @@ main {
   text-decoration-color: rgba(147, 163, 188, 0.7);
 }
 
-.skill-deprecated {
-  padding: 0.05rem 0.4rem;
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius-tag);
-  color: var(--muted);
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-}
-
 /* ==========================================================================
    Collapsible sections (closed by default)
    ========================================================================== */
@@ -828,8 +852,8 @@ main {
 .collapsible-summary {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: center;
+  gap: 0.6rem;
   padding: 1.1rem 1.4rem;
   border-radius: var(--radius-tile);
   list-style: none;
@@ -853,7 +877,7 @@ main {
 }
 
 .collapsible-summary h2 {
-  font-size: clamp(1.4rem, 3vw, 1.8rem);
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
   font-weight: 750;
   letter-spacing: -0.02em;
 }
@@ -874,8 +898,6 @@ main {
 
 /* Subtle variant: centred, smaller, almost no glass. */
 .collapsible-subtle .collapsible-summary {
-  justify-content: center;
-  gap: 0.6rem;
   width: fit-content;
   min-width: min(100%, 26rem);
   margin: 0 auto;
@@ -1044,6 +1066,54 @@ a.dev-stack-name:hover {
 }
 
 /* ==========================================================================
+   Page-load intro (stages set on <html data-intro> by App.jsx)
+   ========================================================================== */
+
+/* The typed name sits on top of an invisible copy of the full name, which holds its space. */
+.hero-name {
+  position: relative;
+}
+
+.hero-name-ghost {
+  visibility: hidden;
+}
+
+.hero-name-typed {
+  position: absolute;
+  inset: 0;
+}
+
+/* Everything that waits for the name, and for the hero, to finish. */
+.hero-text > :not(.hero-name),
+.hero-photo,
+.site-header,
+.content,
+.site-footer {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Stage 'name': only the name is visible. */
+[data-intro='name'] :is(.hero-text > :not(.hero-name), .hero-photo) {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+/* Stages 'name' and 'hero': the rest of the page waits. */
+:is([data-intro='name'], [data-intro='hero']) :is(.site-header, .content, .site-footer, .scroll-hint) {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* The hero lines come in one after another. */
+.hero-text > :nth-child(2) { transition-delay: 0ms; }
+.hero-text > :nth-child(3) { transition-delay: 90ms; }
+.hero-text > :nth-child(4) { transition-delay: 180ms; }
+.hero-text > :nth-child(5) { transition-delay: 270ms; }
+.hero-text > :nth-child(6) { transition-delay: 360ms; }
+.hero-text > :nth-child(7) { transition-delay: 450ms; }
+.hero-photo { transition-delay: 450ms; }
+
+/* ==========================================================================
    Scroll hint
    ========================================================================== */
 .scroll-hint {
@@ -1115,6 +1185,81 @@ a.dev-stack-name:hover {
     font-size: clamp(2.75rem, 4.25vw, 4rem);
   }
 
+  /* Each tile section becomes one row that scrolls sideways. The next tile peeks in
+     at the right edge to show there is more. Padding (cancelled by the negative
+     margin) leaves room for the hover lift and focus outline. */
+  .tile-row {
+    display: flex;
+    gap: 1rem;
+    margin: -0.75rem;
+    padding: 0.75rem 0.75rem 1.25rem;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 0.75rem;
+    scrollbar-width: thin;
+    scrollbar-color: var(--glass-border-strong) transparent;
+  }
+
+  .tile-row > li {
+    flex: 0 0 min(19rem, 85%);
+    scroll-snap-align: start;
+  }
+
+  .tile-row:focus-visible {
+    outline: 2px solid var(--glass-border-strong);
+    outline-offset: -2px;
+    border-radius: var(--radius-tile);
+  }
+
+  /* Fade the tiles out on each side that still has more to scroll to. */
+  .tile-row-wrap {
+    --fade: 5rem;
+    position: relative;
+  }
+
+  .tile-row-wrap[data-more-right] .tile-row {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - var(--fade)), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - var(--fade)), transparent);
+  }
+
+  .tile-row-wrap[data-more-left] .tile-row {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fade));
+    mask-image: linear-gradient(to right, transparent, #000 var(--fade));
+  }
+
+  .tile-row-wrap[data-more-left][data-more-right] .tile-row {
+    -webkit-mask-image: linear-gradient(
+      to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent
+    );
+    mask-image: linear-gradient(
+      to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent
+    );
+  }
+
+  .section-toggle {
+    display: inline-flex;
+  }
+
+  .tile-row-arrow {
+    display: grid;
+    position: absolute;
+    top: 50%;
+    z-index: 2;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-top: -1.375rem;
+    border-radius: 50%;
+  }
+
+  .tile-row-arrow-left {
+    left: -0.5rem;
+  }
+
+  .tile-row-arrow-right {
+    right: -0.5rem;
+  }
+
   /* More breathing room between the hero lines than on phones. */
   .hero-tagline {
     margin-top: 1.5rem;
@@ -1124,6 +1269,7 @@ a.dev-stack-name:hover {
     margin-top: 1.75rem;
   }
 
+  .hero-school,
   .hero-location {
     margin-top: 0.35rem;
   }
@@ -1228,9 +1374,12 @@ a.dev-stack-name:hover {
     border-radius: var(--radius-tile-sm);
   }
 
-  .card-grid,
-  .skills-grid {
+  .card-grid {
     gap: 0.75rem;
+  }
+
+  .skills-grid {
+    --skills-gap: 0.75rem;
   }
 
   .tile-open {
@@ -1243,7 +1392,7 @@ a.dev-stack-name:hover {
   }
 
   .skill-group {
-    flex: 1 1 100%;
+    padding: 1.5rem 1.25rem 1.25rem;
   }
 
   .skill-group[data-state='hit'] {
@@ -1267,6 +1416,13 @@ a.dev-stack-name:hover {
   .modal-close {
     top: 0.75rem;
     right: 0.75rem;
+  }
+}
+
+/* Very narrow phones: one column of skills, so long names don't squash. */
+@media (max-width: 480px) {
+  .skills-grid {
+    columns: 1;
   }
 }
 

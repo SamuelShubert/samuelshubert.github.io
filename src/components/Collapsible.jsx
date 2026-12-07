@@ -10,7 +10,7 @@ export default function Collapsible({ id, title, subtle = false, children }) {
       <details>
         <summary className="collapsible-summary glass">
           <h2>{title}</h2>
-          <ChevronDown className="collapsible-chevron" size={subtle ? 18 : 22} strokeWidth={1.8} aria-hidden="true" />
+          <ChevronDown className="collapsible-chevron" size={18} strokeWidth={1.8} aria-hidden="true" />
         </summary>
         {children}
       </details>
