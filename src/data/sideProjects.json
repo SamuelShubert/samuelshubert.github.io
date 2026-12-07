@@ -36,7 +36,7 @@
     "context": "Learning project",
     "badges": [
       {
-        "label": "Before AI coding",
+        "label": "Hand-coded, pre-AI",
         "kind": "pre-ai"
       }
     ],
@@ -69,7 +69,7 @@
     "context": "Made for work",
     "badges": [
       {
-        "label": "Before AI coding",
+        "label": "Hand-coded, pre-AI",
         "kind": "pre-ai"
       }
     ],
