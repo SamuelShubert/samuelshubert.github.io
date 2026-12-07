@@ -38,7 +38,7 @@ export default function Tile({ item, onOpen }) {
         <TitleIcon name={item.icon} size={22} />
         {item.title}
       </span>
-      {item.level && <span className="meta">{item.level}</span>}
+      {item.type && <span className="meta">{item.type}</span>}
 
       {/* Bottom row: tags on the left, badges pushed to the bottom right. */}
       {(shownTags.length > 0 || item.badges.length > 0) && (
