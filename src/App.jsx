@@ -1,3 +1,4 @@
+import { useCallback, useEffect, useLayoutEffect, useState } from 'react';
 import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import TileSection from './components/TileSection.jsx';
@@ -13,8 +14,42 @@ import sideProjects from './data/sideProjects.json';
 import hackathons from './data/hackathons.json';
 import experience from './data/experience.json';
 
+// How long the rest of the hero gets to fade in before the rest of the page follows.
+const HERO_TO_PAGE_DELAY = 900;
+
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Page-load intro, in three stages:
+// 'name' - only the name is shown while it types itself out,
+// 'hero' - the rest of the hero fades in,
+// 'page' - the header, sections and footer fade in.
+// The stage is put on <html data-intro> and styles.css does the hiding and fading.
+function useIntro() {
+  const [stage, setStage] = useState(prefersReducedMotion ? 'page' : 'name');
+
+  // Layout effect, so the page is hidden before the first paint and doesn't flash.
+  useLayoutEffect(() => {
+    document.documentElement.dataset.intro = stage;
+  }, [stage]);
+
+  useEffect(() => {
+    if (stage !== 'hero') {
+      return undefined;
+    }
+    const timer = window.setTimeout(() => setStage('page'), HERO_TO_PAGE_DELAY);
+    return () => window.clearTimeout(timer);
+  }, [stage]);
+
+  const onNameTyped = useCallback(() => {
+    setStage((current) => (current === 'name' ? 'hero' : current));
+  }, []);
+
+  return { animateName: !prefersReducedMotion, onNameTyped };
+}
+
 export default function App() {
   useReveal();
+  const { animateName, onNameTyped } = useIntro();
 
   return (
     <>
@@ -40,7 +75,7 @@ export default function App() {
 
       <main id="main">
         {/* On wide screens the hero stays put on the left while .content scrolls on the right. */}
-        <Hero />
+        <Hero animateName={animateName} onNameTyped={onNameTyped} />
         <div className="content">
           <TileSection id="experience" title="Education and Experience" items={experience} />
           <TileSection id="university-projects" title="University Projects" items={projects} />

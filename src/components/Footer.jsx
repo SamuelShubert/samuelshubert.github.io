@@ -40,6 +40,13 @@ export default function Footer() {
           Side Rays from <ExternalLink href="https://www.reactbits.dev">React Bits</ExternalLink>.
         </p>
 
+        <h4>Animation</h4>
+        <p>
+          The typed name uses{' '}
+          <ExternalLink href="https://github.com/maxeth/react-type-animation">react-type-animation</ExternalLink>,
+          under the MIT License.
+        </p>
+
         <h4>Privacy</h4>
         <p>
           This site sets no cookies and doesn&apos;t track you. It&apos;s hosted on GitHub Pages, which logs

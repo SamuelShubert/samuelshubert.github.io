@@ -1,34 +1,101 @@
 [
   {
-    "category": "Languages",
-    "items": ["Java", "Python", "C#", "JavaScript", "TypeScript", "SQL", "Bash", { "name": "Swift", "deprecated": true }]
+    "category": "Programming languages",
+    "items": [
+      "Java",
+      "Python",
+      "C#",
+      "JavaScript",
+      "TypeScript",
+      { "name": "Swift", "deprecated": true }
+    ]
   },
   {
-    "category": "Backend",
-    "items": ["Spring Boot", "Spring Modulith", "Spring Security", "OAuth2", "JPA & Hibernate", "FastAPI", "Hexagonal architecture & DDD"]
+    "category": "Backend development",
+    "items": [
+      "Spring Boot",
+      "Spring Modulith",
+      "Spring Security",
+      "FastAPI",
+      "JPA & Hibernate",
+      "OAuth2",
+      "Keycloak"
+    ]
   },
   {
-    "category": "Frontend & desktop",
-    "items": ["HTML", "CSS", "React", "Vite", "Bootstrap", "Thymeleaf", "Leaflet", "JavaFX"]
+    "category": "Frontend & UI development",
+    "items": [
+      "HTML",
+      "CSS",
+      "React",
+      "Vite",
+      "Bootstrap",
+      "Thymeleaf",
+      "Leaflet",
+      "JavaFX"
+    ]
   },
   {
-    "category": "Data & messaging",
-    "items": ["PostgreSQL", "SQLite", "RabbitMQ"]
+    "category": "Databases & messaging",
+    "items": [
+      "SQL",
+      "PostgreSQL",
+      "SQLite",
+      "RabbitMQ"
+    ]
   },
   {
-    "category": "Tooling",
-    "items": ["Git", "Linux terminal", "Gradle", "Docker & Docker Compose", "Traefik", "GitLab CI", "GitHub Actions", "Keycloak"]
+    "category": "Architecture & engineering",
+    "items": [
+      "Hexagonal architecture",
+      "Domain-Driven Design (DDD)"
+    ]
   },
   {
-    "category": "Hardware",
-    "items": ["Arduino"]
+    "category": "DevOps & infrastructure",
+    "items": [
+      "Linux",
+      "Bash",
+      "Docker",
+      "Docker Compose",
+      "Traefik",
+      "GitLab CI",
+      "GitHub Actions"
+    ]
   },
   {
-    "category": "IDEs",
-    "items": ["IntelliJ IDEA", "Visual Studio", "VS Code", "PyCharm", "WebStorm"]
+    "category": "Development tools",
+    "items": [
+      "Git",
+      "Gradle",
+      "IntelliJ IDEA",
+      "Visual Studio",
+      "VS Code",
+      "PyCharm",
+      "WebStorm"
+    ]
   },
   {
-    "category": "Creative",
-    "items": ["Photography", "Adobe Photoshop", "Adobe Lightroom", "Adobe Premiere Pro", "DaVinci Resolve", "Sony cameras", "Nikon cameras"]
+    "category": "Hardware & embedded development",
+    "items": [
+      "Arduino"
+    ]
+  },
+  {
+    "category": "Photography & image editing",
+    "items": [
+      "Photography",
+      "Adobe Photoshop",
+      "Adobe Lightroom",
+      "Sony cameras",
+      "Nikon cameras"
+    ]
+  },
+  {
+    "category": "Video production",
+    "items": [
+      "Adobe Premiere Pro",
+      "DaVinci Resolve"
+    ]
   }
 ]

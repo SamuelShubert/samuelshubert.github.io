@@ -109,14 +109,12 @@ export default function Skills() {
                 const dimmed = hasQuery && !itemHit && !group.categoryHit;
                 return (
                   <li key={name} data-dimmed={dimmed || undefined}>
-                    <span className={item.deprecated ? 'skill-name-deprecated' : undefined}>
+                    <span
+                      className={item.deprecated ? 'skill-name-deprecated' : undefined}
+                      title={item.deprecated ? 'Used it once, forgot most of it' : undefined}
+                    >
                       {itemHit ? highlight(name, query) : name}
                     </span>
-                    {item.deprecated && (
-                      <span className="skill-deprecated" title="Used it once, forgot most of it">
-                        @deprecated
-                      </span>
-                    )}
                   </li>
                 );
               })}

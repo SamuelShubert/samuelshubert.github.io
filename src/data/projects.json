@@ -1,11 +1,10 @@
-﻿[
+[
   {
     "id": "air-freight",
     "title": "Air Freight Operations",
     "subtitle": null,
     "period": "2026 – now",
     "context": "Programming 6 at KdG",
-    "summary": "A modular Spring Boot backend for air freight operations, built with DDD and hexagonal architecture.",
     "badges": [],
     "crown": false,
     "description": "Backend for an air freight operations system, built as a modular monolith with Spring Modulith and domain-driven design. Each module follows hexagonal architecture, with PostgreSQL for persistence, RabbitMQ for messaging between modules and Keycloak for security.",
@@ -21,11 +20,10 @@
     "subtitle": null,
     "period": "2026 – now",
     "context": "Integration 5 at KdG",
-    "summary": "A board-game platform with a Python AI opponent, connected to the Spring platform through events.",
     "badges": [],
     "crown": false,
     "description": "A gaming platform for two-player board games. The Spring Boot platform and its React frontend talk to a separate Python game service through events only, and the game comes with an AI opponent based on Monte Carlo tree search.",
-    "role": "Team project. I'm responsible for single sign-on with Keycloak across the platform and its games, and for PostgreSQL persistence.",
+    "role": "Team project.",
     "result": null,
     "tech": ["Java", "Spring Boot", "React", "Keycloak", "RabbitMQ", "PostgreSQL", "Python", "FastAPI"],
     "links": [],
@@ -37,7 +35,6 @@
     "subtitle": "Campus community platform",
     "period": "2025 – 2026",
     "context": "Integration 4 at KdG",
-    "summary": "A platform for KdG students to share carpools, find activities and chat with each other.",
     "badges": [],
     "crown": false,
     "description": "Students can create and join carpool rides with CO₂ tracking, browse and organise activities, and message each other in real time in journey, activity and direct chats. Public transport routes from De Lijn are shown next to carpool options, and moderators get a report system and an admin statistics dashboard.",
@@ -53,7 +50,6 @@
     "subtitle": "Reverse proxy, HTTPS and Docker Compose",
     "period": "2025 – 2026",
     "context": "Infrastructure 3 at KdG",
-    "summary": "A multi-container Docker Compose setup behind a Traefik reverse proxy, with automatic HTTPS.",
     "badges": [],
     "crown": false,
     "description": "Four containers on one internal Docker network, with Traefik as the only entry point on ports 80 and 443. Traefik handles SSL termination and routes by URL path: /app to my own app and /excalidraw to Excalidraw, using a strip-prefix middleware because Excalidraw expects to run at the root. Certificates come from ZeroSSL through ACME with a DNS-01 challenge on DuckDNS, and renew automatically with no Certbot or manual steps. PostgreSQL data and the certificate are kept in volumes, secrets live in an .env file, and my app is built with a multi-stage Dockerfile into a small JRE image. The app itself is a simple Camera RAW Format Reference in Spring Boot.",
@@ -61,9 +57,7 @@
     "result": null,
     "tech": ["Traefik", "Docker Compose", "DuckDNS", "ZeroSSL", "PostgreSQL", "Spring Boot"],
     "links": [{ "label": "Visit app", "url": "https://sam-infra3.duckdns.org/app/" }],
-    "images": [
-      { "src": "images/projects/camera-raw-reference-architecture.webp", "alt": "Architecture diagram: Traefik routes /app to the Spring Boot app and PostgreSQL, and /excalidraw to Excalidraw" }
-    ]
+    "images": []
   },
   {
     "id": "guvrdian",
@@ -71,7 +65,6 @@
     "subtitle": "Sun exposure alerts",
     "period": "2025 – 2026",
     "context": "Integration 3 at KdG",
-    "summary": "A Spring Boot web app that sends personal alerts based on UV, temperature and humidity.",
     "badges": [],
     "crown": false,
     "description": "Users register, log in and get a dashboard with insights and personal alerts based on their preferences and their UV, temperature and humidity exposure. Server-side rendered with Thymeleaf on a layered Spring Boot backend. It ran on a server on the KdG network, and a scheduled Bash script pulled the latest code from GitLab and redeployed it every night.",

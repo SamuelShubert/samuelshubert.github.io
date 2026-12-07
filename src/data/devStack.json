@@ -15,7 +15,8 @@
       { "name": "Side Rays", "note": "WebGL background from React Bits", "url": "https://www.reactbits.dev/backgrounds/side-rays" },
       { "name": "Bricolage Grotesque", "note": "Headings", "url": "https://fonts.google.com/specimen/Bricolage+Grotesque" },
       { "name": "Source Serif 4", "note": "Body text", "url": "https://fonts.google.com/specimen/Source+Serif+4" },
-      { "name": "Silkscreen", "note": "Pixel font for my name", "url": "https://fonts.google.com/specimen/Silkscreen" }
+      { "name": "Silkscreen", "note": "Pixel font for my name", "url": "https://fonts.google.com/specimen/Silkscreen" },
+      { "name": "react-type-animation", "note": "Types out my name when the page loads", "url": "https://github.com/maxeth/react-type-animation" }
     ]
   },
   {

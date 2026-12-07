@@ -4,8 +4,11 @@
     "title": "Barista (part-time)",
     "company": "Starbucks",
     "period": "May 2025 – now",
-    "place": null,
-    "points": ["Making drinks and serving customers part-time, alongside my studies."]
+    "place": "Railway station",
+    "points": [
+      "Making coffee on the Mastrena 2 and other drinks, serving customers in English and Dutch.",
+      "Part of a team in a busy, fast-paced store, alongside my studies."
+    ]
   },
   {
     "id": "rapport-front-of-house",
@@ -36,7 +39,7 @@
     "place": "Amazon, Shoreditch, London, UK",
     "points": [
       "Trained barista, working the coffee machine and the till at the same time.",
-      "On-site Allergen Champion, and helped with catering set-ups and food prep."
+      "On-site Allergen Champion, and handled catering set-ups and food prep."
     ]
   }
 ]
