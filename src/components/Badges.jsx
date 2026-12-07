@@ -18,7 +18,7 @@ export default function Badges({ badges, className }) {
         const kind = KINDS[badge.kind];
         const Icon = kind?.icon;
         return (
-          <span key={badge.label} className={`badge badge-${badge.kind}`} title={kind?.title}>
+          <span key={badge.label} className="badge" title={kind?.title}>
             {Icon && <Icon size={13} strokeWidth={2} aria-hidden="true" />}
             {badge.label}
           </span>
