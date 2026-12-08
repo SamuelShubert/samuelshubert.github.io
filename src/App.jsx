@@ -5,7 +5,7 @@ import TileSection from './components/TileSection.jsx';
 import Skills from './components/Skills.jsx';
 import NonTechWork from './components/NonTechWork.jsx';
 import Footer from './components/Footer.jsx';
-import SideRays from './components/SideRays.jsx';
+import Backdrop from './components/Backdrop.jsx';
 import ScrollHint from './components/ScrollHint.jsx';
 import { useReveal } from './hooks/useReveal.js';
 import projects from './data/projects.json';
@@ -52,21 +52,7 @@ export default function App() {
 
   return (
     <>
-      <div className="backdrop" aria-hidden="true">
-        <SideRays
-          rayColor1="#A8C686"
-          rayColor2="#93A3BC"
-          blend={0.55}
-          origin="top-right"
-          speed={1.2}
-          intensity={1.6}
-          spread={2}
-          density={5}
-          glow={0.8}
-          opacity={0.85}
-          mouseInfluence={0.35}
-        />
-      </div>
+      <Backdrop />
 
       <a className="skip-link" href="#main">Skip to content</a>
 
