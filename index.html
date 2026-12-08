@@ -3,22 +3,48 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Programmer &amp; photographer. Computer Science student" />
+    <!-- For Google. The og: tags below are what Discord, LinkedIn and WhatsApp show. -->
+    <meta name="description" content="Samuel Shubert, programmer and photographer in Antwerp. 3rd year Applied Computer Science student at KdG, on my way to becoming a full-stack developer." />
     <!-- Link preview on Discord, LinkedIn, WhatsApp and similar apps. -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://samuelshubert.github.io/" />
     <meta property="og:title" content="Samuel Shubert" />
     <meta property="og:description" content="Programmer &amp; photographer. Computer Science student" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://samuelshubert.github.io/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Samuel Shubert - Programmer &amp; Photographer" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- Tells search engines who this page is about. Keep in sync with src/data/site.json. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Samuel Shubert",
+        "url": "https://samuelshubert.github.io/",
+        "jobTitle": "Applied Computer Science student",
+        "description": "Programmer & photographer. Computer Science student",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "KdG University of Applied Sciences"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Antwerp",
+          "addressCountry": "BE"
+        },
+        "sameAs": [
+          "https://github.com/SamuelShubert",
+          "https://www.linkedin.com/in/samuel-shubert/",
+          "https://codepen.io/samuelshubert/"
+        ]
+      }
+    </script>
     <meta name="theme-color" content="#0f0f0f" />
+    <!-- The one official address for this page. Must match og:url and the structured data. -->
+    <link rel="canonical" href="https://samuelshubert.github.io/" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Silkscreen&display=swap"
-      rel="stylesheet"
-    />
-    <title>Samuel Shubert</title>
+    <title>Samuel Shubert - Programmer &amp; Photographer</title>
   </head>
   <body>
     <div id="root"></div>

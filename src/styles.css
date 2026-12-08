@@ -23,8 +23,8 @@
   --radius-control: 12px;
   --radius-tag: 6px;
 
-  --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
-  --font-body: 'Source Serif 4', Georgia, serif;
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-body: 'Source Serif 4 Variable', Georgia, serif;
   --font-pixel: 'Silkscreen', var(--font-display);
 
   --measure: 62ch;
