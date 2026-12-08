@@ -7,7 +7,7 @@ const SECTIONS = [
   { id: 'university-projects', label: 'University Projects' },
   { id: 'hobby-projects', label: 'Hobby Projects' },
   { id: 'hackathons', label: 'Hackathons' },
-  { id: 'skills', label: 'Skills' },
+  { id: 'skills', label: 'Tech Skills' },
 ];
 
 export default function Header() {

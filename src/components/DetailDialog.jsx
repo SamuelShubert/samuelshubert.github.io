@@ -23,7 +23,7 @@ export default function DetailDialog({ item, onClose }) {
           </h3>
           {item.type && <p className="meta">{item.type}</p>}
           {item.subtitle && <p className="detail-subtitle">{item.subtitle}</p>}
-          <Badges badges={item.badges} className="detail-badges" showHints />
+          <Badges badges={item.badges} className="detail-badges" longLabels />
 
           {item.images.length > 0 && (
             <div className="detail-images">
