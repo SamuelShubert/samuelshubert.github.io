@@ -23,7 +23,7 @@ export default function Footer() {
         <h4>Fonts</h4>
         <p>
           Silkscreen for my name, Bricolage Grotesque for headings and Source Serif 4 for text, all
-          under the SIL Open Font License and loaded from Google Fonts.
+          under the SIL Open Font License and served from this site.
         </p>
 
         <h4>Icons</h4>
@@ -50,8 +50,8 @@ export default function Footer() {
         <h4>Privacy</h4>
         <p>
           This site sets no cookies and doesn&apos;t track you. It&apos;s hosted on GitHub Pages, which logs
-          visitors&apos; IP addresses for security, and the fonts are loaded from Google, which also
-          receives your IP address.
+          visitors&apos; IP addresses for security. Everything else, fonts included, is served from this
+          site, so no other company sees your visit.
         </p>
 
         <div className="link-row">
