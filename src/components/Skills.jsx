@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import skills from '../data/skills.json';
+import Collapsible from './Collapsible.jsx';
 
 // A skill is either a plain string or { name, deprecated } for one I no longer use.
 function skillName(item) {
@@ -30,7 +31,6 @@ function highlight(text, query) {
 }
 
 const DEPRECATED_NOTE = 'used it once, forgot most of it';
-const hasDeprecated = skills.some((group) => group.items.some((item) => item.deprecated));
 
 export default function Skills() {
   const [search, setSearch] = useState('');
@@ -76,12 +76,8 @@ export default function Skills() {
   }
 
   return (
-    <section id="skills" className="section skills">
-      <div className="section-head" data-reveal>
-        <h2>Skills</h2>
-      </div>
-
-      <div className="skills-search" data-reveal>
+    <Collapsible id="skills" title="Tech Skills" className="skills">
+      <div className="skills-search">
         <label className="visually-hidden" htmlFor="skills-search-input">Search skills</label>
         <input
           id="skills-search-input"
@@ -94,7 +90,7 @@ export default function Skills() {
         <p className="skills-status" role="status">{statusText}</p>
       </div>
 
-      <div className="skills-grid" data-reveal>
+      <div className="skills-grid">
         {results.map((group) => (
           <div
             key={group.category}
@@ -125,13 +121,6 @@ export default function Skills() {
           </div>
         ))}
       </div>
-
-      {/* Visible key for the crossed-out style. Screen readers get the note on each skill instead. */}
-      {hasDeprecated && (
-        <p className="skills-key" data-reveal aria-hidden="true">
-          <span className="skill-name-deprecated">Crossed out</span>: {DEPRECATED_NOTE}.
-        </p>
-      )}
-    </section>
+    </Collapsible>
   );
 }

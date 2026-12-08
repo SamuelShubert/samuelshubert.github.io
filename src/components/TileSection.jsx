@@ -51,7 +51,7 @@ export default function TileSection({ id, title, items }) {
 
   return (
     <section id={id} className="section">
-      <div className="section-head tile-section-head" data-reveal>
+      <div className="section-head" data-reveal>
         <h2>{title}</h2>
         {/* Only shown when the row has tiles out of view, or is already expanded. */}
         {(expanded || moreLeft || moreRight) && (

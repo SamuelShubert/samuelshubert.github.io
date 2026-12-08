@@ -9,7 +9,7 @@
     "icon": null,
     "problem": null,
     "description": "Backend for an air freight operations system, built as a modular monolith with Spring Modulith and domain-driven design. Each module follows hexagonal architecture, with PostgreSQL for persistence, RabbitMQ for messaging between modules and Keycloak for security.",
-    "role": "Pair project. I build the backend while my partner builds the React frontend.",
+    "role": "Duo project.",
     "result": null,
     "tech": ["Java", "Spring Boot", "Spring Modulith", "PostgreSQL", "RabbitMQ", "Keycloak", "Docker Compose"],
     "links": [],

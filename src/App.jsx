@@ -4,7 +4,6 @@ import Hero from './components/Hero.jsx';
 import TileSection from './components/TileSection.jsx';
 import Skills from './components/Skills.jsx';
 import NonTechWork from './components/NonTechWork.jsx';
-import DevStack from './components/DevStack.jsx';
 import Footer from './components/Footer.jsx';
 import SideRays from './components/SideRays.jsx';
 import ScrollHint from './components/ScrollHint.jsx';
@@ -83,7 +82,6 @@ export default function App() {
           <TileSection id="hackathons" title="Hackathons" items={hackathons} />
           <Skills />
           <NonTechWork />
-          <DevStack />
         </div>
       </main>
 

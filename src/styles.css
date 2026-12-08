@@ -5,10 +5,8 @@
    ========================================================================== */
 :root {
   --paper: #0f0f0f;
-  --surface: #2d2e2e;
   --ink: #eeeeee;
   --ink-soft: rgba(238, 238, 238, 0.8);
-  --ink-faint: rgba(238, 238, 238, 0.55);
   --muted: #93a3bc;
   --signal: #a8c686;
   --signal-ink: #0f0f0f;
@@ -17,7 +15,6 @@
   --glass-bg: rgba(45, 46, 46, 0.32);
   --glass-bg-strong: rgba(30, 31, 31, 0.78);
   --glass-border: rgba(238, 238, 238, 0.14);
-  --glass-border-faint: rgba(238, 238, 238, 0.08);
   --glass-border-strong: rgba(238, 238, 238, 0.32);
   --glass-blur: 18px;
 
@@ -29,7 +26,6 @@
   --font-display: 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'Source Serif 4', Georgia, serif;
   --font-pixel: 'Silkscreen', var(--font-display);
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 
   --measure: 62ch;
   --gutter: clamp(1rem, 4vw, 2.5rem);
@@ -148,15 +144,14 @@ main {
 
 /* Lucide icons and brand logos */
 .lucide,
-.brand-icon {
+.brand-icon,
+.brand-image {
   display: block;
   flex: none;
 }
 
 /* Official LinkedIn logo file, used as its brand guidelines allow: not recoloured or stretched. */
 .brand-image {
-  display: block;
-  flex: none;
   width: auto;
   height: 18px;
 }
@@ -197,14 +192,21 @@ main {
   border-radius: var(--radius-tile);
 }
 
+/* Lists used for layout: no bullets or indent. */
+.card-grid,
+.dash-list,
+.link-row,
+.detail-tags {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 /* Responsive grid of cards. Set --card-min to change the column width. */
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--card-min, 19rem)), 1fr));
   gap: 1rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
 }
 
 /* Small grey line of facts: period, place, context. */
@@ -219,12 +221,6 @@ main {
 }
 
 /* List with "-" bullets. */
-.dash-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
 .dash-list li {
   display: flex;
   gap: 0.6rem;
@@ -241,9 +237,6 @@ main {
   display: flex;
   flex-wrap: wrap;
   gap: 0.6rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
 }
 
 .pill {
@@ -326,24 +319,6 @@ main {
 /* Only badges with a hover tooltip get the help cursor. */
 .badge[title] {
   cursor: help;
-}
-
-/* In the popup each badge sits on its own line with its explanation written out. */
-.badges-with-hints {
-  flex-direction: column;
-  align-items: flex-start;
-}
-
-.badge-with-hint {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.3rem 0.6rem;
-}
-
-.badge-hint {
-  color: var(--muted);
-  font-size: 0.85rem;
 }
 
 /* ==========================================================================
@@ -432,8 +407,12 @@ main {
   font-family: var(--font-display);
 }
 
-.hero-school {
+.hero-school,
+.hero-location {
   margin: 0.2rem 0 0;
+}
+
+.hero-school {
   color: var(--ink-soft);
   font-size: 1.05rem;
 }
@@ -454,7 +433,6 @@ main {
 }
 
 .hero-location {
-  margin: 0.2rem 0 0;
   color: var(--muted);
   font-size: 1rem;
 }
@@ -491,6 +469,10 @@ main {
 }
 
 .section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
   margin-bottom: 1.75rem;
 }
 
@@ -579,7 +561,9 @@ main {
   padding-top: 0.5rem;
 }
 
-.tile-tags {
+/* Row of tech tags, on tiles and in the popup. */
+.tile-tags,
+.detail-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem;
@@ -593,13 +577,6 @@ main {
 .tile-row-arrow,
 .section-toggle {
   display: none;
-}
-
-.tile-section-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
 }
 
 .section-toggle {
@@ -711,11 +688,15 @@ main {
 }
 
 /* Tile detail content */
-.modal-panel > .detail-subtitle {
-  margin-top: 0.3rem;
+.modal-panel > .detail-subtitle,
+.modal-panel > .detail-result {
   color: var(--signal);
   font-family: var(--font-display);
   font-weight: 600;
+}
+
+.modal-panel > .detail-subtitle {
+  margin-top: 0.3rem;
 }
 
 .detail-badges {
@@ -724,12 +705,6 @@ main {
 
 .detail-role {
   color: var(--ink-soft);
-}
-
-.modal-panel > .detail-result {
-  color: var(--signal);
-  font-family: var(--font-display);
-  font-weight: 600;
 }
 
 .detail-images {
@@ -745,38 +720,32 @@ main {
 }
 
 .detail-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  margin: 1.25rem 0 0;
-  padding: 0;
-  list-style: none;
+  margin-top: 1.25rem;
 }
 
 /* ==========================================================================
    Skills
    ========================================================================== */
-.skills .section-head {
-  margin-bottom: 1.5rem;
-  text-align: center;
-}
-
 .skills-search {
+  margin-top: 1.5rem;
   text-align: center;
 }
 
+/* A short, underlined search field: no box, just a bottom border. */
 .skills-search input {
-  width: 100%;
-  padding: 0.8rem 1.25rem;
-  border: 1px solid color-mix(in srgb, var(--ink) 22%, transparent);
-  border-radius: 10px;
+  width: min(100%, 22rem);
+  padding: 0.4rem 0.5rem;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
+  border-radius: 0;
+  -webkit-appearance: none;
+  appearance: none;
   background: transparent;
   color: var(--ink);
   font: inherit;
-  font-size: 1rem;
+  font-size: 0.95rem;
   text-align: center;
-  box-shadow: 0 0 14px color-mix(in srgb, var(--ink) 6%, transparent);
-  transition: border-color var(--ease), box-shadow var(--ease);
+  transition: border-color var(--ease);
 }
 
 .skills-search input::placeholder {
@@ -785,10 +754,7 @@ main {
 
 .skills-search input:focus-visible {
   outline: none;
-  border-color: color-mix(in srgb, var(--ink) 60%, transparent);
-  box-shadow:
-    0 0 0 3px color-mix(in srgb, var(--ink) 10%, transparent),
-    0 0 20px color-mix(in srgb, var(--ink) 18%, transparent);
+  border-bottom-color: var(--ink);
 }
 
 .skills-status {
@@ -806,11 +772,9 @@ main {
 }
 
 .skill-group {
-  display: block;
   margin-bottom: var(--skills-gap);
   break-inside: avoid;
   padding: 2rem 2rem 1.75rem;
-  text-align: left;
   scroll-margin: 7rem;
   transition: opacity var(--ease), border-color var(--ease), box-shadow var(--ease), transform var(--ease);
 }
@@ -824,6 +788,8 @@ main {
 .skill-group li {
   align-items: center;
   padding: 0.2rem 0;
+  font-family: var(--font-display);
+  font-weight: 300;
   transition: opacity var(--ease);
 }
 
@@ -856,14 +822,6 @@ main {
   text-decoration-color: color-mix(in srgb, var(--muted) 70%, transparent);
 }
 
-.skills-key {
-  margin: 1rem 0 0;
-  color: var(--muted);
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  text-align: center;
-}
-
 /* ==========================================================================
    Collapsible sections (closed by default)
    ========================================================================== */
@@ -878,6 +836,8 @@ main {
   gap: 0.6rem;
   padding: 1.1rem 1.4rem;
   border-radius: var(--radius-tile);
+  /* A bit more see-through than the standard glass. */
+  background: rgba(45, 46, 46, 0.18);
   list-style: none;
   cursor: pointer;
   transition: border-color var(--ease);
@@ -918,32 +878,6 @@ main {
   margin-top: 1rem;
 }
 
-/* Subtle variant: centred, smaller, almost no glass. */
-.collapsible-subtle .collapsible-summary {
-  width: fit-content;
-  min-width: min(100%, 26rem);
-  margin: 0 auto;
-  padding: 1rem 2.5rem;
-  border-color: var(--glass-border-faint);
-  background: transparent;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
-  box-shadow: none;
-}
-
-.collapsible-subtle .collapsible-summary h2 {
-  color: var(--ink-soft);
-  font-size: 1.05rem;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
-.collapsible-subtle .card {
-  border-color: var(--glass-border-faint);
-  background: rgba(45, 46, 46, 0.16);
-  box-shadow: none;
-}
-
 /* ==========================================================================
    Non-tech work
    ========================================================================== */
@@ -954,7 +888,6 @@ main {
 }
 
 .job-title {
-  font-family: var(--font-display);
   font-size: 1.2rem;
   font-weight: 700;
   line-height: 1.2;
@@ -976,68 +909,6 @@ main {
 
 .job-points li + li {
   margin-top: 0.35rem;
-}
-
-/* ==========================================================================
-   Website tech stack
-   ========================================================================== */
-.dev-stack-intro {
-  margin: 1.25rem 0 0;
-  color: var(--muted);
-  font-size: 0.95rem;
-  text-align: center;
-}
-
-.dev-stack-grid {
-  --card-min: 17rem;
-}
-
-.dev-stack-group h3 {
-  color: var(--muted);
-  font-family: var(--font-display);
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.dev-stack-group ul {
-  margin: 0.75rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.dev-stack-group li {
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
-}
-
-.dev-stack-group li + li {
-  margin-top: 0.75rem;
-}
-
-.dev-stack-name {
-  color: var(--ink-soft);
-  font-family: var(--font-display);
-  font-size: 0.95rem;
-  font-weight: 600;
-}
-
-a.dev-stack-name {
-  text-decoration-color: color-mix(in srgb, var(--signal) 60%, transparent);
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
-}
-
-a.dev-stack-name:hover {
-  color: var(--signal);
-}
-
-.dev-stack-note {
-  color: var(--ink-faint);
-  font-size: 0.85rem;
-  line-height: 1.45;
 }
 
 /* ==========================================================================
@@ -1219,8 +1090,9 @@ a.dev-stack-name:hover {
     scrollbar-color: var(--glass-border-strong) transparent;
   }
 
-  /* Skills stays a narrow, centred block even though the column is wide. */
-  .skills {
+  /* The skills inside stay a narrow, centred block even though the column is wide. */
+  .skills-search,
+  .skills-grid {
     max-width: 48rem;
     margin-inline: auto;
   }
@@ -1428,10 +1300,6 @@ a.dev-stack-name:hover {
 
   .skill-group[data-state='hit'] {
     transform: none;
-  }
-
-  .collapsible-subtle .collapsible-summary {
-    padding: 1rem 1.5rem;
   }
 
   .modal {
