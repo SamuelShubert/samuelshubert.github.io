@@ -2,7 +2,8 @@
 
 My portfolio website.
 
-- Website: https://samuelshubert.github.io
+- Website: https://samuelshubert.com
+- Website (git hosted): https://samuelshubert.github.io
 - Repository: https://github.com/SamuelShubert/samuelshubert.github.io
 
 ## Tech stack

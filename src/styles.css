@@ -189,7 +189,7 @@ main {
 /* Card: a padded, rounded box. Pair with .glass. */
 .card {
   padding: 1.5rem;
-  border-radius: var(--radius-tile);
+  border-radius: 0 var(--radius-tile);
 }
 
 /* Lists used for layout: no bullets or indent. */
@@ -245,7 +245,7 @@ main {
   justify-content: center;
   gap: 0.5rem;
   padding: 0.4rem 1rem;
-  border-radius: var(--radius-control);
+  border-radius: 0 var(--radius-control);
   color: var(--ink);
   font-family: var(--font-display);
   font-size: 0.95rem;
@@ -339,7 +339,7 @@ main {
   justify-content: space-between;
   gap: 1.5rem;
   padding: 0.7rem 1.25rem;
-  border-radius: 16px;
+  border-radius: 0 0 16px 16px;
   font-family: var(--font-display);
 }
 
@@ -537,7 +537,7 @@ main {
   aspect-ratio: 16 / 9;
   margin-bottom: 0.5rem;
   border: 1px solid var(--glass-border);
-  border-radius: var(--radius-control);
+  border-radius: 0 var(--radius-control);
   object-fit: cover;
   object-position: center;
 }
@@ -641,7 +641,7 @@ main {
   max-height: calc(100dvh - 2rem);
   padding: clamp(1.5rem, 4vw, 2.25rem);
   overflow-y: auto;
-  border-radius: 24px;
+  border-radius: 0 24px;
   background: var(--glass-bg-strong);
 }
 
@@ -727,14 +727,15 @@ main {
    Skills
    ========================================================================== */
 .skills-search {
-  margin-top: 1.5rem;
+  margin: 1.75rem 0 1.5rem;
   text-align: center;
 }
 
 /* A short, underlined search field: no box, just a bottom border. */
 .skills-search input {
   width: min(100%, 22rem);
-  padding: 0.4rem 0.5rem;
+  /* Equal side padding, so the typed text stays centred next to the clear button. */
+  padding: 0.55rem 2rem;
   border: 0;
   border-bottom: 1px solid color-mix(in srgb, var(--ink) 30%, transparent);
   border-radius: 0;
@@ -757,11 +758,24 @@ main {
   border-bottom-color: var(--ink);
 }
 
+/* Smaller, softer clear button (Chrome, Edge, Safari). */
+.skills-search input::-webkit-search-cancel-button {
+  cursor: pointer;
+  opacity: 0.5;
+  transform: scale(0.8);
+  transition: opacity var(--ease);
+}
+
+.skills-search input::-webkit-search-cancel-button:hover {
+  opacity: 0.9;
+}
+
 .skills-status {
-  min-height: 1.6em;
-  margin: 0.6rem 0 0;
+  min-height: 1.5em;
+  margin: 0.9rem 0 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
 }
 
 /* Two columns, filled top to bottom, so each card is only as tall as its list. */
@@ -835,7 +849,7 @@ main {
   justify-content: center;
   gap: 0.6rem;
   padding: 1.1rem 1.4rem;
-  border-radius: var(--radius-tile);
+  border-radius: var(--radius-tile) 0;
   /* A bit more see-through than the standard glass. */
   background: rgba(45, 46, 46, 0.18);
   list-style: none;
@@ -934,6 +948,45 @@ main {
 
 .footer-link:hover {
   color: var(--ink);
+}
+
+/* ==========================================================================
+   404 page
+   ========================================================================== */
+
+/* Overrides the main page's <main> layout. min-height includes the padding
+   (box-sizing: border-box), so the page fits the screen without scrolling. */
+.not-found {
+  display: grid;
+  grid-template-columns: 1fr;
+  place-items: center;
+  max-width: none;
+  min-height: 100dvh;
+  padding: var(--gutter);
+  text-align: center;
+}
+
+.not-found-card {
+  max-width: 28rem;
+  padding: 2.5rem 2rem;
+}
+
+.not-found-code {
+  margin: 0;
+  color: var(--signal);
+  font-family: var(--font-pixel);
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.not-found h1 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.not-found-text {
+  margin: 0 0 1.75rem;
+  color: var(--muted);
 }
 
 /* ==========================================================================
@@ -1288,10 +1341,6 @@ main {
   .tile-open {
     top: 1rem;
     right: 1rem;
-  }
-
-  .skills-search {
-    margin-bottom: 1.75rem;
   }
 
   .skill-group {
