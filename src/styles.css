@@ -337,6 +337,7 @@ main {
   gap: 1.5rem;
   padding: 0.7rem 1.25rem;
   font-family: var(--font-display);
+  border: 0;
 }
 
 .site-mark {
